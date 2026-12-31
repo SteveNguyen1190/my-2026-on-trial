@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My 2026 on trial</title>
+<meta name="description" content="A personal archive of 2026 as nine case files. You vote true or false, then the evidence comes out.">
+<meta property="og:title" content="I put my 2026 on trial. You're the jury.">
+<meta property="og:description" content="Nine claims, each with a number that settled it. Vote first, then the evidence comes out.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23edc987' d='M2 7h11l3 4h14v17H2z'/%3E%3Cpath fill='none' stroke='%23b3202a' stroke-width='3' d='M8 18l5 5 11-9'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:wght@600;700&family=Special+Elite&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#desk">Skip to the cases</a>
+
+<header class="band">
+  <h1>I put my 2026 on trial. You're the jury.</h1>
+  <p>Nine claims from my year, each with a number that settled it. Vote first. The evidence stays sealed until you do.</p>
+</header>
+
+<noscript><p class="band">The case files need JavaScript to open.</p></noscript>
+
+<main>
+  <section id="desk" class="band" aria-label="Case files">
+    <nav id="tabs" aria-label="Choose a case"></nav>
+    <article id="folder" tabindex="-1" aria-live="polite"></article>
+    <p id="tally"></p>
+  </section>
+
+  <section id="trail" class="band">
+    <h2>The paper trail starts on December 7</h2>
+    <p>That's when this project's log begins. Each bar is a day of saved changes: 180 in all, 53 of them on December 10. The red dots show when a case was closed. The log has nothing for January to November, so this archive doesn't either.</p>
+    <div id="days" role="img" aria-label="Bar chart of saved changes per day, December 7 to 31. The busiest day is December 10 with 53."></div>
+  </section>
+
+  <section id="open" class="band">
+    <h2>Still open</h2>
+    <p>Two cases go into 2027 without a verdict. I wrote down the date before I knew the answer.</p>
+    <ul id="pending"></ul>
+  </section>
+</main>
+
+<footer class="band">
+  <p>The numbers come from my own project log and from public counts made in December 2026. Your votes stay in this browser. AI helped me build this page, and I'm the one on trial.</p>
+</footer>
+
+<script src="cases.js"></script>
+<script src="audio/manifest.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
